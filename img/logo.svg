@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 88" width="520" height="88" role="img" aria-label="Κέντρο Παιδιατρικής Μέριμνας">
+  <g transform="translate(0,4) scale(.98)">
+    <circle cx="40" cy="40" r="34" fill="none" stroke="hsl(166 52% 42%)" stroke-width="2.5"/>
+    <circle cx="40" cy="40" r="27" fill="hsl(166 34% 96%)"/>
+    <text x="40" y="52" text-anchor="middle" font-family='"Syne", serif' font-size="30" fill="hsl(168 22% 13%)" letter-spacing="1">ΠΑΙ</text></g>
+  <text x="100" y="40" font-family="Syne, serif" font-size="25" letter-spacing="1.4" fill="hsl(168 22% 13%)" font-weight="600">Κέντρο Παιδιατρικής Μέριμνας</text>
+  <line x1="100" y1="52" x2="226" y2="52" stroke="hsl(166 52% 42%)" stroke-width="1.5" opacity=".8"/>
+  <text x="100" y="70" font-family='"Inter", sans-serif' font-size="12.5" letter-spacing="2.6" fill="rgba(0,0,0,.55)">ΠΑΙΔΙΑΤΡΙΚΌ ΚΈΝΤΡΟ</text>
+</svg>
