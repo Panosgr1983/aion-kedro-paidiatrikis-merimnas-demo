@@ -8,15 +8,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ΚΕΝΤΡΟ ΠΑΙΔΙΑΤΡΙΚΗΣ ΜΕΡΙΜΝΑΣ">
 <meta property="og:title" content="ΚΕΝΤΡΟ ΠΑΙΔΙΑΤΡΙΚΗΣ ΜΕΡΙΜΝΑΣ — Παιδιατρικό κέντρο">
-<meta property="og:description" content="Παιδιατρικό κέντρο μεριμνάς στο Γαλάτσι — παρακολούθηση ανάπτυξης, πρόληψη και συνεχής φροντίδα για το παιδί σας.">
+<meta property="og:description" content="Παιδιατρικό κέντρο μεριμνάς στο Γαλάτσι — παρακολούθηση ανάπτυξης, πρόληψη και συνεχής φροντίδα σε κάθε ηλικία.">
 <meta property="og:url" content="https://panosgr1983.github.io/aion-kedro-paidiatrikis-merimnas-demo/">
 <meta property="og:image" content="img/hero-ai.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="hsl(168 22% 13%)">
-<meta name="site-gender" content="unknown">
-<meta name="description" content="Παιδιατρικό κέντρο μεριμνάς στο Γαλάτσι — παρακολούθηση ανάπτυξης, πρόληψη και συνεχής φροντίδα για το παιδί σας.">
+<meta name="site-gender" content="n">
+<meta name="description" content="Παιδιατρικό κέντρο μεριμνάς στο Γαλάτσι — παρακολούθηση ανάπτυξης, πρόληψη και συνεχής φροντίδα σε κάθε ηλικία.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Physician","name":"ΚΕΝΤΡΟ ΠΑΙΔΙΑΤΡΙΚΗΣ ΜΕΡΙΜΝΑΣ","medicalSpecialty":"Παιδιατρικό κέντρο","telephone":"210 291 3533","address":{"@type":"PostalAddress","streetAddress":"Αγ. Γλυκερίας 3, Γαλάτσι","addressLocality":"Γαλάτσι","addressRegion":"Αττική"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Από ποια ηλικία δέχεστε παιδιά;","acceptedAnswer":{"@type":"Answer","text":"Από τη βρεφική ηλικία. Καλέστε στο 210 291 3533 για να επιβεβαιωθεί η διαθεσιμότητα."}},{"@type":"Question","name":"Χρειάζεται ραντεβού;","acceptedAnswer":{"@type":"Answer","text":"Συνιστάται τηλεφωνική επικοινωνία πρώτα, ώστε να εξασφαλιστεί η διαθεσιμότητα."}},{"@type":"Question","name":"Τι να φέρω στην πρώτη επίσκεψη;","acceptedAnswer":{"@type":"Answer","text":"Βιβλιάριο υγείας παιδιού και τυχόν προηγούμενες εξετάσεις."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Από ποια ηλικία δέχεστε παιδιά;","acceptedAnswer":{"@type":"Answer","text":"Από τη βρεφική ηλικία· καλέστε στο 210 291 3533 για διαθεσιμότητα."}},{"@type":"Question","name":"Χρειάζεται ραντεβού;","acceptedAnswer":{"@type":"Answer","text":"Συνιστάται τηλεφωνική επικοινωνία πρώτα."}},{"@type":"Question","name":"Τι να φέρω στην πρώτη επίσκεψη;","acceptedAnswer":{"@type":"Answer","text":"Βιβλιάριο υγείας παιδιού και προηγούμενες εξετάσεις."}},{"@type":"Question","name":"Γίνονται εμβολιασμοί;","acceptedAnswer":{"@type":"Answer","text":"Ναι, σύμφωνα με το εθνικό πρόγραμμα εμβολιασμών."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -31,31 +31,25 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Inter",syste
 .burger i{width:16px;height:2px;background:var(--burger-lines,#fff);transition:.28s}
 .burger i:nth-child(2){margin:5px 0}
 .burger.open{transform:rotate(90deg)}
-section{--reveal-y:14px}
-.hero{position:relative;min-height:clamp(560px,86vh,820px);display:flex;align-items:flex-end;overflow:hidden}
-.hero-bg{position:absolute;inset:0}
-.hero-bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.1s ease,transform 9s linear}
-.hero-bg img.on{opacity:1;transform:scale(1)}
-.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,color-mix(in srgb,var(--ink) 94%,transparent) 0%,color-mix(in srgb,var(--ink) 76%,transparent) 38%,color-mix(in srgb,var(--ink) 38%,transparent) 70%,color-mix(in srgb,var(--ink) 10%,transparent) 92%)}
-.hero-inner{position:relative;z-index:2;max-width:1152px;margin:0 auto;padding:0 24px 72px;width:100%;color:var(--paper)}
-.slides{position:relative;max-width:620px}
-.slide{display:none}.slide.on{display:block;animation:fade .9s cubic-bezier(.2,.7,.2,1)}
-@keyframes fade{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-.slide .k{color:var(--accent2)}
-.slide h1{margin-bottom:20px;text-shadow:0 2px 24px color-mix(in srgb,var(--ink) 55%,transparent)}
-.slide p{font-size:1.06rem;color:color-mix(in srgb,var(--paper) 88%,transparent);max-width:34rem;margin-bottom:32px}
-.dots{display:flex;gap:10px;margin-top:36px}
-.dots button{width:38px;height:3px;border:0;background:color-mix(in srgb,var(--paper) 32%,transparent);cursor:pointer;border-radius:2px;transition:.3s}
-.dots button.on{background:var(--accent2);width:56px}
-.hero-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:54px;height:54px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--paper) 70%,transparent);background:color-mix(in srgb,var(--ink) 62%,transparent);color:#fff;cursor:pointer;font-size:1.35rem;backdrop-filter:blur(8px);transition:.25s}
-.hero-arrow:hover{background:var(--accent2)}
-.hero-arrow.prev{left:24px}.hero-arrow.next{right:24px}
-.svc-acc{max-width:840px}
-.svc-acc details{border-bottom:1px solid var(--line);padding:22px 0}
-.svc-acc summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:1.1rem;font-weight:600}
-.svc-acc summary::after{content:'+';color:var(--accent);font-size:1.4rem;transition:.25s}
-.svc-acc details[open] summary::after{content:'−'}
-.svc-acc p{margin-top:14px;font-size:.95rem;color:color-mix(in srgb,var(--ink) 74%,transparent);max-width:62ch}
+section{--reveal-y:40px}
+.hero{max-width:1152px;margin:0 auto;padding:72px 24px 56px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:80vh}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:clamp(400px,58vh,620px)}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:var(--r);opacity:0;transform:scale(.94);transition:opacity .8s,transform .8s}
+.collage img.on{opacity:1;transform:none}
+.collage img:first-child{grid-row:span 2}
+.slide{display:none}.slide.on{display:block;animation:fadeUp .8s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.dots{display:flex;gap:6px;margin-top:28px}
+.dots button{width:28px;height:2px;border:0;background:var(--line);cursor:pointer}
+.dots button.on{background:var(--accent)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.collage{height:320px}}
+.svc-img{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.svc-img .c{border-radius:var(--r);overflow:hidden;background:var(--paper);border:1px solid var(--line);transition:.3s}
+.svc-img .c:hover{transform:translateY(-5px)}
+.svc-img img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.svc-img .t{padding:22px}
+.svc-img h3{font-size:1.05rem;margin-bottom:8px}
+.svc-img p{font-size:.9rem;color:color-mix(in srgb,var(--ink) 70%,transparent)}
 .contact{background:var(--soft);color:var(--ink)}
 .contact h2{color:var(--ink)}
 .contact a{color:var(--accent);font-weight:600}
@@ -82,14 +76,15 @@ section{--reveal-y:14px}
 .trust-mq span{font-size:.9rem;white-space:nowrap;display:flex;gap:10px;align-items:center;color:color-mix(in srgb,var(--ink) 72%,transparent)}
 @media(prefers-reduced-motion:reduce){.trust-mq .track{animation:none}}
 .bio{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.bio-img{aspect-ratio:1;border-radius:var(--r);overflow:hidden}
+.bio-img{aspect-ratio:3/4;border-radius:var(--r);overflow:hidden}
 .bio-img img{width:100%;height:100%;object-fit:cover}
 @media(max-width:900px){.bio{grid-template-columns:1fr}}
-.tl-n{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0;margin-top:40px;border-top:2px solid var(--accent)}
-.tl-n div{padding:24px 18px;border-right:1px solid var(--line)}
-.tl-n div:last-child{border-right:0}
-.tl-n b{display:block;font-family:var(--font-d),serif;font-size:2.6rem;line-height:1;color:var(--accent);margin-bottom:10px}
-.tl-n small{font-size:.85rem;color:color-mix(in srgb,var(--ink) 68%,transparent);line-height:1.5}
+.tl-v{margin-top:32px;position:relative;padding-left:32px}
+.tl-v::before{content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;background:var(--line)}
+.tl-v .it{position:relative;padding-bottom:28px}
+.tl-v .it::before{content:'';position:absolute;left:-28px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--accent);border:2px solid var(--paper)}
+.tl-v b{display:block;font-family:var(--font-d),serif;font-size:1.15rem;color:var(--accent);margin-bottom:2px}
+.tl-v small{font-size:.88rem;color:color-mix(in srgb,var(--ink) 68%,transparent)}
 .faq-c{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
 .faq-c .c{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
 .faq-c h3{font-size:1rem;margin-bottom:10px;color:var(--accent)}
@@ -110,6 +105,8 @@ header.scrolled .n{padding-top:10px;padding-bottom:10px}
 .n{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;max-width:1152px;margin:0 auto;transition:padding .3s ease}
 .mk{display:flex;align-items:center;gap:12px;font-family:"Syne",serif;font-size:1.15rem;letter-spacing:.02em}
 .badge{width:40px;height:40px;display:grid;place-items:center;border-radius:999px;background:var(--accent);color:#fff;font-size:1.1rem}
+.mk img.logo{height:44px;width:auto;display:block}
+@media(max-width:640px){.mk img.logo{height:38px}}
 .tel{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem;border:1px solid var(--line);padding:10px 18px;border-radius:999px}
 /* hero slider — FULL WIDTH, εικόνα γεμάτη, κείμενο πάνω */
 .hero{position:relative;min-height:clamp(560px,86vh,820px);display:flex;align-items:flex-end;overflow:hidden;padding:0}
@@ -177,9 +174,18 @@ summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-cont
 summary::after{content:'+';color:var(--accent);font-size:1.4rem;line-height:1}
 details[open] summary::after{content:'−'}
 details p{margin-top:14px;font-size:.95rem;color:color-mix(in srgb,var(--ink) 75%,transparent)}
-/* HERO πάντα σκούρο: το H1/subtitle είναι λευκό — με ανοιχτό paper γίνεται αόρατο (C09 1:1) */
-.hero{background:var(--ink)!important;color:var(--paper)!important}
-.hero .k{color:var(--accent2,var(--accent))!important;opacity:1}
+/* HERO: το σκούρο φόντο ΜΟΝΟ στα layouts με overlay φωτογραφίας (hero-bg).
+   Στα άλλα (split, collage, centered, stacked) το hero είναι φυσικό χαρτί. */
+.hero:has(.hero-bg){background:var(--ink)!important;color:var(--paper)!important}
+.hero:has(.hero-bg) .k{color:var(--accent2,var(--accent))!important;opacity:1}
+
+/* ΑΝΤΙΘΕΣΗ: το κείμενο μέσα στην κάρτα (.band) ακολουθεί ΤΟ ΦΟΝΤΟ ΤΗΣ ΚΑΡΤΑΣ, όχι του hero.
+   Bug 13/12: stacked layout -> λευκό h1 σε λευκή κάρτα (αόρατο). */
+.band{color:var(--ink)}
+.band h1,.band h2,.band h3,.band p,.band .k{color:inherit}
+.band .k{color:var(--accent);opacity:1}
+.band .slide p{color:color-mix(in srgb,var(--ink) 72%,transparent)}
+.band .b2{border-color:color-mix(in srgb,var(--ink) 30%,transparent);color:var(--ink)}
 
 /* FAQ H3 — ποτέ accent πάνω σε paper (mintjoy 2.94:1) */
 .faq h3, .faq-q, details summary, .c h3, .crd h3, .item h3{color:var(--ink)!important}
@@ -236,53 +242,48 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 </head>
 <body>
 <header><div class="n">
-  <div class="mk"><span class="badge">Κ</span>ΚΕΝΤΡΟ ΠΑΙΔΙΑΤΡΙΚΗΣ ΜΕΡΙΜΝΑΣ</div>
+  <div class="mk"><img class="logo" src="img/logo.svg" alt="ΚΕΝΤΡΟ ΠΑΙΔΙΑΤΡΙΚΗΣ ΜΕΡΙΜΝΑΣ" width="240" height="40" loading="eager"></div>
   <div class="hdr-right">
     <a class="tel" href="tel:2102913533">210 291 3533</a>
     <span class="burger-wrap"><button class="burger" aria-label="Μενού" aria-expanded="false"><i></i><i></i><i></i></button></span>
   </div>
 </div></header>
 
-<section class="hero">
-  <div class="hero-bg"><img src="img/hero-2-ai.png" alt="Ενδεικτική απεικόνιση επαγγελματία υγείας σε ιατρείο" class="on" data-img="0"><img src="img/hero-3-ai.png" alt="Ενδεικτική απεικόνιση επαγγελματία σε διάδρομο κλινικής" class="" data-img="1"><img src="img/hero-2-ai.png" alt="Ενδεικτική απεικόνιση" class="" data-img="2"></div>
-  <button class="hero-arrow prev" aria-label="Προηγούμενη">‹</button>
-  <button class="hero-arrow next" aria-label="Επόμενη">›</button>
-  <div class="hero-inner"><div class="slides">
+<section class="hero"><div><div class="slides">
       <div class="slide on" data-i="0">
         <div class="k">Παιδιατρικό κέντρο</div>
         <h1>Το παιδί<br>στο κέντρο.</h1>
-        <p>Παρακολούθηση ανάπτυξης και πρόληψη, με ήρεμη και κατανοητή ενημέρωση για τους γονείς.</p>
+        <p>Παρακολούθηση ανάπτυξης και ήρεμη ενημέρωση των γονέων.</p>
         <div class="btns" style="margin-top:8px">
           <a class="b1" href="tel:2102913533">Καλέστε τώρα</a>
           <a class="b2" href="#rantevou">Ραντεβού</a>
         </div>
       </div>
       <div class="slide" data-i="1">
-        <div class="k">Πρόληψη</div>
-        <h1>Τακτικός<br>έλεγχος.</h1>
-        <p>Προγραμματισμένες επισκέψεις που προλαβαίνουν, δεν περιμένουν το πρόβλημα.</p>
+        <div class="k">Ανάπτυξη</div>
+        <h1>Μεγαλώνει<br>σωστά;</h1>
+        <p>Τακτικοί έλεγχοι βάρους, ύψους και αναπτυξιακών οροσήμων.</p>
         <div class="btns" style="margin-top:8px">
           <a class="b1" href="tel:2102913533">Καλέστε τώρα</a>
           <a class="b2" href="#rantevou">Ραντεβού</a>
         </div>
       </div>
       <div class="slide" data-i="2">
-        <div class="k">Συνέχεια</div>
-        <h1>Από βρέφος<br>έως έφηβο.</h1>
-        <p>Σταθερή σχέση εμπιστοσύνης σε κάθε στάδιο της ανάπτυξης.</p>
+        <div class="k">Πρώτοι μήνες</div>
+        <h1>Συχνότερες<br>ματιές.</h1>
+        <p>Στενή παρακολούθηση βρεφών, με χρόνο για κάθε ερώτηση.</p>
         <div class="btns" style="margin-top:8px">
           <a class="b1" href="tel:2102913533">Καλέστε τώρα</a>
           <a class="b2" href="#rantevou">Ραντεβού</a>
         </div>
-      </div><div class="dots"><button class="on" data-dot="0" aria-label="Διαφάνεια 1"></button><button class="" data-dot="1" aria-label="Διαφάνεια 2"></button><button class="" data-dot="2" aria-label="Διαφάνεια 3"></button></div></div></div>
-</section>
+      </div><div class="dots"><button class="on" data-dot="0" aria-label="Διαφάνεια 1"></button><button class="" data-dot="1" aria-label="Διαφάνεια 2"></button><button class="" data-dot="2" aria-label="Διαφάνεια 3"></button></div></div></div><div class="collage"><img src="img/space-ai.png" alt="Ενδεικτική απεικόνιση σύγχρονου ιατρικού χώρου" class="on"><img src="img/hero-ai.png" alt="Ενδεικτική απεικόνιση αίθουσας αναμονής ιατρείου" class=""><img src="img/hero-2-ai.png" alt="Ενδεικτική απεικόνιση εισόδου ιατρείου" class=""><img src="img/hero-3-ai.png" alt="Ενδεικτική απεικόνιση" class=""><img src="img/hero-4-ai.png" alt="Ενδεικτική απεικόνιση σύγχρονου ιατρικού χώρου" class=""></div></section>
 
-<div class="trust-mq"><div class="track"><span>⏱ Πολυετής εμπειρία</span><span>📍 Γαλάτσι</span><span>✓ Εξειδικευμένη φροντίδα</span><span>⏱ Πολυετής εμπειρία</span><span>📍 Γαλάτσι</span><span>✓ Εξειδικευμένη φροντίδα</span></div></div>
+<div class="trust-mq"><div class="track"><span>✦ Αγ. Γλυκερίας 3, Γαλάτσι</span><span>◈ Βρεφική–εφηβική ηλικία</span><span>✓ Εμβολιασμοί</span><span>◉ Συμβουλευτική γονέων</span><span>✦ Αγ. Γλυκερίας 3, Γαλάτσι</span><span>◈ Βρεφική–εφηβική ηλικία</span><span>✓ Εμβολιασμοί</span><span>◉ Συμβουλευτική γονέων</span></div></div>
 
 <section><div class="w">
   <div class="k">Εξειδίκευση</div>
   <h2>Υπηρεσίες</h2>
-<div class="svc-acc"><details><summary>Παρακολούθηση ανάπτυξης</summary><p>Τακτικοί έλεγχοι βάρους, ύψους και αναπτυξιακών οροσήμων.</p></details><details><summary>Εμβολιασμοί</summary><p>Ολοκληρωμένο πρόγραμμα εμβολιασμών σύμφωνα με το εθνικό πρωτόκολλο.</p></details><details><summary>Πρόληψη &amp; ενημέρωση</summary><p>Καθοδήγηση γονέων για διατροφή, ύπνο και καθημερινή φροντίδα.</p></details><details><summary>Βρεφική ηλικία</summary><p>Στενή παρακολούθηση των πρώτων μηνών, με συχνότερες επισκέψεις.</p></details><details><summary>Σχολική ηλικία</summary><p>Έλεγχος ανάπτυξης και σχολικές βεβαιώσεις.</p></details><details><summary>Εφηβεία</summary><p>Στήριξη στην εφηβική ανάπτυξη με διακριτικότητα και συνέχεια.</p></details></div>
+<div class="svc-img"><div class="c"><img src="img/service-ai-1.png" alt="Ενδεικτική απεικόνιση: Παρακολούθηση ανάπτυξης"><div class="t"><h3>Παρακολούθηση ανάπτυξης</h3><p>Έλεγχοι βάρους, ύψους και αναπτυξιακών οροσήμων.</p></div></div><div class="c"><img src="img/service-ai-2.png" alt="Ενδεικτική απεικόνιση: Εμβολιασμοί"><div class="t"><h3>Εμβολιασμοί</h3><p>Πρόγραμμα σύμφωνα με το εθνικό πρωτόκολλο.</p></div></div><div class="c"><img src="img/service-ai-3.png" alt="Ενδεικτική απεικόνιση: Βρεφική ηλικία"><div class="t"><h3>Βρεφική ηλικία</h3><p>Στενή παρακολούθηση των πρώτων μηνών.</p></div></div><div class="c"><img src="img/service-ai-4.png" alt="Ενδεικτική απεικόνιση: Σχολική ηλικία"><div class="t"><h3>Σχολική ηλικία</h3><p>Έλεγχος ανάπτυξης και σχολικές βεβαιώσεις.</p></div></div><div class="c"><img src="img/service-ai-5.png" alt="Ενδεικτική απεικόνιση: Εφηβεία"><div class="t"><h3>Εφηβεία</h3><p>Στήριξη στην εφηβική ανάπτυξη με διακριτικότητα.</p></div></div><div class="c"><img src="img/service-ai-6.png" alt="Ενδεικτική απεικόνιση: Συμβουλευτική γονέων"><div class="t"><h3>Συμβουλευτική γονέων</h3><p>Διατροφή, ύπνος και καθημερινή φροντίδα.</p></div></div></div>
 </div></section>
 
 <section class="alt" id="rantevou"><div class="w">
@@ -295,13 +296,13 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
   </div>
 </div></section>
 
-<section><div class="w bio"><div><div class="k">Ο ιατρός</div><h2 style="margin-bottom:20px">Παιδιατρική με συνέχεια</h2><p style="color:color-mix(in srgb,var(--ink) 78%,transparent)">Η φροντίδα ενός παιδιού δεν είναι μία επίσκεψη. Είναι μια πορεία με τακτικούς ελέγχους, σαφή ενημέρωση των γονέων και συνέχεια σε κάθε ηλικία.</p><div class="tl-n"><div><b>2008</b><small>Έναρξη ιδιωτικού ιατρείου</small></div><div><b>2010</b><small>Διευθυντής Κλινικής</small></div><div><b>Σήμερα</b><small>Συνεχής κλινική πράξη</small></div></div></div><div class="bio-img"><img src="img/people-1-ai.png" alt="Ενδεικτική απεικόνιση επαγγελματία υγείας">></div></div></section>
+<section><div class="w bio"><div class="bio-img"><img src="img/people-2-ai.png" alt="Ενδεικτική απεικόνιση επαγγελματία υγείας">></div><div><div class="k">Το πρόσωπο</div><h2 style="margin-bottom:20px">Παιδιατρική με συνέχεια</h2><p style="color:color-mix(in srgb,var(--ink) 78%,transparent)">Η φροντίδα ενός παιδιού δεν είναι μία επίσκεψη. Είναι πορεία με τακτικούς ελέγχους, σαφή ενημέρωση των γονέων και συνέχεια από τη βρεφική ηλικία έως την εφηβεία.</p><div class="tl-v"><div class="it"><b>2008</b><small>Έναρξη ιδιωτικού ιατρείου</small></div><div class="it"><b>2010</b><small>Διευθυντής Κλινικής</small></div><div class="it"><b>Σήμερα</b><small>Συνεχής κλινική πράξη</small></div></div></div></div></section>
 
 <section class="alt"><div class="w">
   <div class="k">Η προσέγγιση</div>
   <h2>Πώς λειτουργεί η επίσκεψη</h2>
   <div class="steps">
-<div class="st"><b>01</b><h3>Τηλεφωνικό ραντεβού</h3><p style="font-size:.92rem;color:color-mix(in srgb,var(--ink) 70%,transparent)">Κλείνετε τηλεφωνικά και δηλώνετε την ηλικία του παιδιού.</p></div><div class="st"><b>02</b><h3>Πρώτη επίσκεψη</h3><p style="font-size:.92rem;color:color-mix(in srgb,var(--ink) 70%,transparent)">Πλήρες ιστορικό και κλινική εξέταση.</p></div><div class="st"><b>03</b><h3>Πρόγραμμα ελέγχων</h3><p style="font-size:.92rem;color:color-mix(in srgb,var(--ink) 70%,transparent)">Ορίζουμε μαζί τις επόμενες επισκέψεις.</p></div><div class="st"><b>04</b><h3>Συνέχεια</h3><p style="font-size:.92rem;color:color-mix(in srgb,var(--ink) 70%,transparent)">Σταθερή επικοινωνία για ό,τι προκύψει.</p></div>
+<div class="st"><b>01</b><h3>Τηλεφωνικό ραντεβού</h3><p style="font-size:.92rem;color:color-mix(in srgb,var(--ink) 70%,transparent)">Στο 210 291 3533 — δηλώνετε την ηλικία του παιδιού.</p></div><div class="st"><b>02</b><h3>Πρώτη επίσκεψη</h3><p style="font-size:.92rem;color:color-mix(in srgb,var(--ink) 70%,transparent)">Πλήρες ιστορικό και κλινική εξέταση.</p></div><div class="st"><b>03</b><h3>Πρόγραμμα ελέγχων</h3><p style="font-size:.92rem;color:color-mix(in srgb,var(--ink) 70%,transparent)">Ορίζουμε μαζί τις επόμενες επισκέψεις.</p></div><div class="st"><b>04</b><h3>Συνέχεια</h3><p style="font-size:.92rem;color:color-mix(in srgb,var(--ink) 70%,transparent)">Σταθερή επικοινωνία για ό,τι προκύψει.</p></div>
   </div>
 </div></section>
 
@@ -317,7 +318,7 @@ footer .w{max-width:1152px;margin:0 auto;padding:0 24px}
 <section class="alt"><div class="w">
   <div class="k">Χρήσιμες πληροφορίες</div>
   <h2>Συχνές ερωτήσεις</h2>
-  <div class="faq-c"><div class="c"><h3>Από ποια ηλικία δέχεστε παιδιά;</h3><p>Από τη βρεφική ηλικία. Καλέστε στο 210 291 3533 για να επιβεβαιωθεί η διαθεσιμότητα.</p></div><div class="c"><h3>Χρειάζεται ραντεβού;</h3><p>Συνιστάται τηλεφωνική επικοινωνία πρώτα, ώστε να εξασφαλιστεί η διαθεσιμότητα.</p></div><div class="c"><h3>Τι να φέρω στην πρώτη επίσκεψη;</h3><p>Βιβλιάριο υγείας παιδιού και τυχόν προηγούμενες εξετάσεις.</p></div></div>
+  <div class="faq-c"><div class="c"><h3>Από ποια ηλικία δέχεστε παιδιά;</h3><p>Από τη βρεφική ηλικία· καλέστε στο 210 291 3533 για διαθεσιμότητα.</p></div><div class="c"><h3>Χρειάζεται ραντεβού;</h3><p>Συνιστάται τηλεφωνική επικοινωνία πρώτα.</p></div><div class="c"><h3>Τι να φέρω στην πρώτη επίσκεψη;</h3><p>Βιβλιάριο υγείας παιδιού και προηγούμενες εξετάσεις.</p></div><div class="c"><h3>Γίνονται εμβολιασμοί;</h3><p>Ναι, σύμφωνα με το εθνικό πρόγραμμα εμβολιασμών.</p></div></div>
 
 </div></section>
 
